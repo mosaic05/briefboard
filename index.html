@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BriefBoard — investor updates in one click</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <div class="logo">Brief<span>Board</span></div>
+      <h1>Investor updates your investors actually read.</h1>
+      <p class="sub">Connect your metrics once. Every month, BriefBoard drafts a crisp,
+        honest update — numbers, wins, asks — ready to send in one click.</p>
+      <a class="cta" href="#waitlist">Join the waitlist</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="features">
+      <div class="card">
+        <h3>Auto-drafted</h3>
+        <p>Your MRR, runway, and shipped work pulled into a clean narrative draft.</p>
+      </div>
+      <div class="card">
+        <h3>Honest by default</h3>
+        <p>Flat month? The draft says so, with context. Investors trust consistency.</p>
+      </div>
+      <div class="card">
+        <h3>One click to send</h3>
+        <p>Review, tweak a line, send. Five minutes a month, not five hours.</p>
+      </div>
+    </section>
+    <section id="waitlist" class="waitlist">
+      <h2>Early access</h2>
+      <p>BriefBoard is in private beta. Leave your email and we'll reach out.</p>
+      <form onsubmit="return joinWaitlist(event)">
+        <input type="email" id="email" placeholder="you@company.com" required />
+        <button type="submit">Request access</button>
+      </form>
+      <p id="thanks" class="thanks" hidden>Thanks — you're on the list.</p>
+    </section>
+  </main>
+  <footer class="wrap foot">
+    <p>&copy; 2026 BriefBoard. A demo startup built with Founderr.</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
